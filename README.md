@@ -1,16 +1,17 @@
-<p align="center">
-  <img src="assets/hero@2x.png" width="100%" alt="Daedalus. Engineering, intelligence, research. Building intelligent software with a human touch. M.S. Computer Science, AWS Certified Developer.">
-</p>
+Hi, I'm Daedalus.
 
-<a href="https://github.com/swapdrimo17/moyena-companion">
-  <img src="assets/building@2x.png" width="100%" alt="Currently building Moyena, an expressive, privacy-first desktop companion for macOS. Open repository.">
-</a>
+I'm a software developer, mostly writing Python. Lately I've been experimenting with computer vision, small local language models and agentic AI.
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/swapdrimo17?tab=repositories"><img src="assets/card-engineering@2x.png" width="100%" alt="Engineering portfolio: current products and software systems."></a></td>
-    <td width="50%"><a href="https://github.com/swapnanildas1752"><img src="assets/card-academic@2x.png" width="100%" alt="Academic portfolio: research, coursework and ML experiments, on the older GitHub account of Swapnanil Das."></a></td>
-  </tr>
-</table>
+### Currently working on
 
-<img src="assets/interests@2x.png" width="100%" alt="Areas of interest: applied AI, agentic AI, computer vision, multimodal learning, distributed systems, cloud engineering.">
+**[Moyena](https://github.com/swapdrimo17/moyena-companion)** is a desktop companion for macOS: a small character that sits on your screen and reacts to what you're doing. It notices how long you've been at the computer and when you step away, and if you turn the camera on, whether you're actually there. It responds with expressions and animations, and speech bubbles are on the way.
+
+What I want to find out is how much a small language model running on your own machine can learn about your routine without retraining the model. Moyena is where I'm trying that.
+
+- **Working now:** Python, PySide6, OpenCV, MediaPipe, and a state estimator that smooths noisy signals over time
+- **In progress:** speech bubbles, and testing whether small Qwen models running through llama.cpp are fast enough on a Mac
+- **Planned:** local memory in SQLite, learning daily habits from simple statistics, and memory-augmented replies that retrieve from that memory on-device (RAG)
+
+### Older work
+
+My university projects and earlier experiments are on my other account: [github.com/swapnanildas1752](https://github.com/swapnanildas1752)
