@@ -1,6 +1,6 @@
 Hi, I'm Daedalus.
 
-I'm a software developer, mostly writing Python. Lately I've been experimenting with computer vision, small local language models and agentic AI.
+I'm a software developer, mostly writing Python. Lately I've been experimenting with computer vision, local language models and agentic AI.
 
 ### Currently working on
 
