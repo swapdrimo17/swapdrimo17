@@ -4,13 +4,9 @@ I'm a software developer, mostly writing Python. Lately I've been experimenting 
 
 ### Currently working on
 
-**[Moyena](https://github.com/swapdrimo17/moyena-companion)** is a desktop companion for macOS: a small character that sits on your screen and reacts to what you're doing. It notices how long you've been at the computer and when you step away, and if you turn the camera on, whether you're actually there. It responds with expressions, animations and speech bubbles that suggest a break, with buttons to reply.
+**[Moyena](https://github.com/swapdrimo17/moyena-companion)** — A local-first macOS desktop companion that uses activity signals to offer context-aware check-ins and reminders. Currently working on persistent memory, habit learning and on-device language model integration.
 
-What I want to find out is how much a small language model running on your own machine can learn about your routine without retraining the model. Moyena is where I'm trying that.
-
-- **Working now:** Python, PySide6, OpenCV, MediaPipe, a state estimator that smooths noisy signals over time, and proactive speech bubbles
-- **In progress:** testing whether small Qwen models running through llama.cpp are fast enough on a Mac
-- **Planned:** local memory in SQLite, learning daily habits from simple statistics, and memory-augmented replies that retrieve from that memory on-device (RAG)
+**[NOAH](https://github.com/swapdrimo17/Noah)** — A Python framework for coordinating specialized AI agents, retrieving past engineering experience and evaluating their performance. Currently exploring how agents can learn from verified outcomes and reuse that knowledge across projects.
 
 ### Older work
 
