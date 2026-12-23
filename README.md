@@ -4,7 +4,7 @@ I'm a software developer, mostly writing Python. Lately I've been experimenting 
 
 ### Currently working on
 
-**[Moyena](https://github.com/swapdrimo17/moyena-companion)** — A local-first macOS desktop companion that uses activity signals to offer context-aware check-ins and reminders. Currently working on persistent memory, habit learning and on-device language model integration.
+**[Moyena](https://github.com/swapdrimo17/moyena-companion)** — A local-first macOS desktop companion that uses activity signals to offer context-aware check-ins and reminders. Opt-in persistent memory in a local SQLite file is now in; next up are habit learning and on-device language model integration.
 
 **[NOAH](https://github.com/swapdrimo17/Noah)** — A Python framework for coordinating specialized AI agents, retrieving past engineering experience and evaluating their performance. Currently exploring how agents can learn from verified outcomes and reuse that knowledge across projects.
 
